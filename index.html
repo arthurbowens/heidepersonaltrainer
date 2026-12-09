@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heide Araujo | Personal Trainer e Consultoria Online</title>
+<meta name="claude:search" content="Landing page em português para uma personal trainer, com consultoria online, planos mensal, trimestral e semestral, desafio de 21 dias, FAQ e botões de WhatsApp. Visual em rosa, vinho e preto, com fotos da profissional.">
+<meta name="description" content="Treino montado pra você, com acompanhamento de verdade toda semana. Consultoria online e personal com a Heide Araujo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rosa:#E6195F;
+  --vinho:#8C1D45;
+  --preto:#111111;
+  --branco:#FFFFFF;
+  --rosa-claro:#FCE4EC;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Poppins',system-ui,sans-serif;color:var(--preto);background:var(--branco);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.container{width:min(1120px,92%);margin-inline:auto}
+section{padding:80px 0}
+h1,h2,h3{line-height:1.2}
+h2{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:800;margin-bottom:16px}
+.eyebrow{display:inline-block;color:var(--rosa);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin-bottom:12px}
+
+.btn{display:inline-block;background:var(--rosa);color:var(--branco);font-weight:700;padding:16px 32px;border-radius:999px;text-decoration:none;font-size:1rem;transition:transform .2s,box-shadow .2s,background .2s;box-shadow:0 8px 24px rgba(230,25,95,.35);text-align:center}
+.btn:hover{transform:translateY(-2px);background:#cf1254;box-shadow:0 12px 28px rgba(230,25,95,.5)}
+.btn.light{background:var(--branco);color:var(--rosa);box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.btn.light:hover{background:var(--rosa-claro)}
+
+
+/* HEADER */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(17,17,17,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.site-header .bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.logo .mark{width:38px;height:38px;border-radius:12px;background:var(--rosa);display:grid;place-items:center}
+.logo .mark svg{width:22px;height:22px}
+.logo b{display:block;font-weight:800;font-size:1.05rem;line-height:1.1}
+.logo small{display:block;font-size:.62rem;letter-spacing:.18em;color:#ff8fb5;font-weight:600}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a{color:#eee;text-decoration:none;font-weight:500;font-size:.92rem}
+.nav a:hover{color:var(--rosa)}
+.nav .btn{padding:10px 22px;font-size:.88rem;color:#fff;box-shadow:none}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:#fff;padding:10px}
+.burger span{display:block;height:2px;background:#fff;border-radius:2px;margin:6px 0;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.ico{width:1.2em;height:1.2em;flex:none;vertical-align:-.2em}
+.btn .ico{margin-right:8px}
+.step .ic{width:48px;height:48px;border-radius:14px;background:var(--rosa-claro);color:var(--rosa);display:grid;place-items:center;margin-bottom:16px}
+.step .ic svg{width:26px;height:26px}
+.step .num{display:none}
+.beneficios li svg{flex:none;width:28px;height:28px;padding:5px;border-radius:50%;background:var(--rosa);color:#fff}
+.beneficios li::before{display:none}
+footer .ico{margin-right:4px}
+
+/* HERO */
+.hero{background:var(--preto);color:var(--branco);padding:56px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-180px;top:-180px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(230,25,95,.45),transparent 70%)}
+.hero .container{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;position:relative}
+.hero h1{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;margin-bottom:20px}
+.hero h1 span{color:var(--rosa)}
+.hero p{font-size:1.1rem;color:#ddd;margin-bottom:32px;max-width:540px}
+.cref{margin-top:20px;font-size:.85rem;color:#aaa}
+.hero-img{border-radius:28px;overflow:hidden;border:4px solid var(--rosa);box-shadow:0 20px 60px rgba(230,25,95,.3);max-width:380px;margin-inline:auto}
+.hero-img img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+
+/* IDENTIFICAÇÃO */
+.ident{background:var(--rosa-claro);text-align:center}
+.ident ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:32px 0}
+.ident li{background:var(--branco);padding:28px 22px;border-radius:20px;font-weight:600;box-shadow:0 6px 20px rgba(140,29,69,.08);border-bottom:4px solid var(--rosa)}
+.ident .destaque{font-size:1.2rem;max-width:720px;margin:0 auto;color:var(--vinho);font-weight:600}
+
+/* COMO FUNCIONA */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px}
+.step{background:var(--branco);border:2px solid var(--rosa-claro);border-radius:20px;padding:28px 22px}
+.step .num{width:44px;height:44px;border-radius:50%;background:var(--rosa);color:#fff;font-weight:800;display:grid;place-items:center;margin-bottom:16px}
+.step h3{font-size:1.1rem;margin-bottom:8px}
+.step p{font-size:.95rem;color:#555}
+
+/* SOBRE */
+.sobre{background:var(--vinho);color:var(--branco)}
+.sobre .container{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.sobre .foto{border-radius:28px;overflow:hidden;border:4px solid var(--rosa);max-width:400px}
+.sobre .foto img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.sobre p{margin-bottom:16px;color:#f6dbe5}
+.sobre strong{color:var(--branco)}
+.sobre .eyebrow{color:#ffb3cd}
+
+/* BENEFÍCIOS */
+.beneficios ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.beneficios li{display:flex;gap:14px;align-items:flex-start;padding:20px;background:var(--rosa-claro);border-radius:16px;font-weight:500}
+.beneficios li::before{content:"✓";flex:none;width:28px;height:28px;border-radius:50%;background:var(--rosa);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem}
+
+/* PLANOS */
+.planos{background:var(--preto);color:var(--branco);text-align:center}
+.planos h2{color:var(--branco)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:40px 0;text-align:left}
+.card{background:var(--rosa-claro);color:var(--preto);border-radius:24px;padding:36px 28px;position:relative}
+.card h3{color:var(--vinho);font-size:1.3rem;margin-bottom:6px}
+.card .off{display:inline-block;background:var(--rosa);color:#fff;font-weight:700;font-size:.8rem;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.card .sess{font-size:1.5rem;font-weight:800;color:var(--rosa);margin-bottom:10px}
+.card p{font-size:.95rem;color:#444}
+.card.top{transform:scale(1.04);border:4px solid var(--rosa);box-shadow:0 20px 50px rgba(230,25,95,.4)}
+.card .tag{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--rosa);color:#fff;font-weight:700;font-size:.78rem;padding:6px 16px;border-radius:999px;white-space:nowrap}
+
+/* DESAFIO */
+.desafio{background:linear-gradient(135deg,var(--rosa),var(--vinho));color:var(--branco);text-align:center}
+.desafio .box{max-width:780px;margin-inline:auto}
+.desafio p{font-size:1.1rem;margin-bottom:32px;color:#ffe9f1}
+.desafio .eyebrow{color:#ffd1e1}
+
+/* FAQ */
+.faq-list{max-width:780px;margin:36px auto 0}
+details{border:2px solid var(--rosa-claro);border-radius:16px;padding:20px 24px;margin-bottom:14px;background:var(--branco)}
+details[open]{border-color:var(--rosa)}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--rosa);font-size:1.6rem;line-height:1;font-weight:600}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:#555}
+
+/* CTA FINAL */
+.cta{background:var(--preto);color:var(--branco);text-align:center}
+.cta p{color:#ddd;margin-bottom:28px;font-size:1.1rem}
+.cta .fone{margin-top:18px;color:#bbb;font-size:1rem}
+.cta h2 span{color:var(--rosa)}
+
+footer{background:#000;color:#999;text-align:center;padding:28px 4%;font-size:.88rem}
+footer a{color:var(--rosa);text-decoration:none}
+
+.wpp-float{position:fixed;right:18px;bottom:18px;z-index:50;background:var(--rosa);color:#fff;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35);text-decoration:none}.wpp-float .ico{width:30px;height:30px;margin:0}
+
+@media(max-width:900px){
+  .burger{display:block}
+  .nav{position:absolute;top:68px;left:0;right:0;background:#111;flex-direction:column;align-items:stretch;gap:0;padding:8px 4% 20px;border-bottom:1px solid rgba(255,255,255,.1);display:none}
+  .nav.open{display:flex}
+  .nav a{padding:14px 4px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav .btn{margin-top:14px;text-align:center;border:0}
+  section{padding:60px 0}
+  .hero .container,.sobre .container{grid-template-columns:1fr;gap:36px}
+  .hero-img,.sobre .foto{max-width:300px}
+  .ident ul,.beneficios ul,.cards{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .card.top{transform:none}
+  .btn{width:100%}
+}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="site-header">
+  <div class="container bar">
+    <a class="logo" href="#topo" aria-label="Heide Araujo Personal Trainer">
+      <span><b>Heide Araujo</b><small>PERSONAL TRAINER</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#planos">Planos</a>
+      <a href="#desafio">Desafio 21 dias</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn" href="https://wa.me/5584996670310" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.11.82.83-3.03-.2-.31a8.2 8.2 0 1 1 6.96 3.84Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.24-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.85-.86 2.07s.88 2.4 1 2.57c.12.16 1.73 2.64 4.2 3.7.59.26 1.05.41 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"/></svg>Fale comigo</a>
+    </nav>
+  </div>
+</div>
+<!-- HERO -->
+<header class="hero" id="topo">
+  <div class="container">
+    <div>
+      <h1>Seu treino montado pra você, com <span>acompanhamento de verdade</span> toda semana</h1>
+      <p>Consultoria online e personal com a Heide Araujo. Treino individual no aplicativo, ajustes semanais e alguém de olho na sua evolução do início ao fim.</p>
+      <a class="btn" href="https://wa.me/5584996670310?text=Oi%20Heide!%20Quero%20come%C3%A7ar%20meu%20acompanhamento." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.11.82.83-3.03-.2-.31a8.2 8.2 0 1 1 6.96 3.84Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.24-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.85-.86 2.07s.88 2.4 1 2.57c.12.16 1.73 2.64 4.2 3.7.59.26 1.05.41 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"/></svg>Quero começar meu acompanhamento</a>
+      <div class="cref">CREF 0009163-G/RN</div>
+    </div>
+    <div class="hero-img"><img src="img/heide-1.png" alt="Heide Araujo, personal trainer, de braços cruzados sorrindo"></div>
+  </div>
+</header>
+
+<!-- IDENTIFICAÇÃO -->
+<section class="ident">
+  <div class="container">
+    <ul>
+      <li>Você já começou a academia várias vezes e parou?</li>
+      <li>Faz treino copiado da internet e não sabe se está certo?</li>
+      <li>Treina e sente que o corpo não muda?</li>
+    </ul>
+    <p class="destaque">Não falta força de vontade. Falta um plano feito pra você e alguém que acompanhe e ajuste quando precisar.</p>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona">
+  <div class="container">
+    <span class="eyebrow">Como funciona</span>
+    <h2>Simples, do primeiro contato à sua evolução</h2>
+    <div class="steps">
+      <div class="step"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Conversa inicial</h3><p>Entendo seu objetivo, sua rotina, seu nível e suas limitações.</p></div>
+      <div class="step"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Treino no aplicativo</h3><p>Seu treino fica no celular, com os exercícios organizados e prontos pra você seguir sozinha, em qualquer lugar.</p></div>
+      <div class="step"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg></div><h3>Acompanhamento semanal</h3><p>Toda semana eu acompanho como foi e ajusto o treino para você continuar evoluindo.</p></div>
+      <div class="step"><div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Evolução constante</h3><p>Nada de treino parado por meses. Seu plano acompanha o seu progresso.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="container">
+    <div class="foto"><img src="img/heide-2.png" alt="Heide Araujo sorrindo" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">Sobre a Heide</span>
+      <h2>Prazer, sou a Heide Araujo</h2>
+      <p>Sou personal trainer (CREF 0009163-G/RN) e acredito em uma coisa: <strong>transformar suor em sorrisos.</strong></p>
+      <p>Trabalho com treino personalizado, consultoria online pelo aplicativo e aulas como Intense HIIT e Ritbox. Meu foco é orientação de verdade: exercícios eficazes, feitos do jeito certo, e motivação constante para você não desistir no meio do caminho.</p>
+      <p><strong>Sua jornada fitness começa aqui, e eu vou estar com você em cada etapa.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="beneficios">
+  <div class="container">
+    <span class="eyebrow">Benefícios</span>
+    <h2>O que você leva no acompanhamento</h2>
+    <ul>
+      <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Treino 100% individual, montado para o seu objetivo</li>
+      <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tudo no aplicativo, sem papel e sem confusão</li>
+      <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Ajustes semanais conforme a sua evolução</li>
+      <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Contato direto comigo para tirar dúvidas</li>
+      <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Treine na academia, em casa ou onde estiver</li>
+      <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Mais disposição, mais saúde e mais confiança no espelho</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section class="planos" id="planos">
+  <div class="container">
+    <span class="eyebrow">Planos</span>
+    <h2>Escolha seu plano</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Mensal</h3>
+        <div class="sess">4 a 8 sessões/mês</div>
+        <p>Acompanhamento semanal pelo aplicativo e ajustes de treino.</p>
+      </div>
+      <div class="card">
+        <h3>Trimestral</h3>
+        <span class="off">10% OFF</span>
+        <div class="sess">12 a 24 sessões</div>
+        <p>Acompanhamento semanal pelo aplicativo e ajustes de treino.</p>
+      </div>
+      <div class="card top">
+        <span class="tag">Mais vantajoso</span>
+        <h3>Semestral</h3>
+        <span class="off">20% OFF</span>
+        <div class="sess">24 a 48 sessões</div>
+        <p>Acompanhamento semanal pelo aplicativo e ajustes de treino.</p>
+      </div>
+    </div>
+    <a class="btn" href="https://wa.me/5584996670310?text=Oi%20Heide!%20Quero%20saber%20os%20valores%20dos%20planos." target="_blank" rel="noopener">Quero saber os valores</a>
+  </div>
+</section>
+
+<!-- DESAFIO -->
+<section class="desafio" id="desafio">
+  <div class="container box">
+    <span class="eyebrow">Projeto especial</span>
+    <h2>Minha Melhor Versão — Desafio de 21 dias</h2>
+    <p>Um projeto em parceria com a nutricionista Rute Azevedo: 21 dias de desafios diários, treinos no aplicativo, e-book e cardápios de emagrecimento, além de um grupo exclusivo no WhatsApp para acompanhamento.</p>
+    <a class="btn light" href="https://wa.me/5584996670310?text=Oi%20Heide!%20Quero%20participar%20da%20pr%C3%B3xima%20turma%20do%20Desafio%20de%2021%20dias." target="_blank" rel="noopener">Quero participar da próxima turma</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div style="text-align:center"><span class="eyebrow">FAQ</span><h2>Perguntas frequentes</h2></div>
+    <div class="faq-list">
+      <details><summary>Preciso ter experiência?</summary><p>Não. O treino é montado para o seu nível, inclusive para quem está começando do zero.</p></details>
+      <details><summary>Posso treinar em casa?</summary><p>Sim. Monto o treino de acordo com o lugar e os equipamentos que você tem.</p></details>
+      <details><summary>Como recebo o treino?</summary><p>Pelo aplicativo, direto no seu celular, com todos os exercícios organizados.</p></details>
+      <details><summary>E se eu não conseguir fazer algum exercício?</summary><p>É para isso que existe o acompanhamento semanal. Eu ajusto o que for preciso.</p></details>
+      <details><summary>Atende só online?</summary><p>Atendo online e presencial. Me chama no WhatsApp para ver a melhor opção para você.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta" id="contato">
+  <div class="container">
+    <h2>Sua <span>melhor versão</span> começa com o primeiro passo</h2>
+    <p>Me chama no WhatsApp e vamos montar juntas o plano ideal pra você.</p>
+    <a class="btn" href="https://wa.me/5584996670310?text=Oi%20Heide!%20Quero%20montar%20meu%20plano." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.11.82.83-3.03-.2-.31a8.2 8.2 0 1 1 6.96 3.84Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.24-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.85-.86 2.07s.88 2.4 1 2.57c.12.16 1.73 2.64 4.2 3.7.59.26 1.05.41 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"/></svg>Falar com a Heide no WhatsApp</a>
+    <div class="fone">(84) 99667-0310</div>
+  </div>
+</section>
+
+<footer>
+  Heide Araujo | Personal Trainer · CREF 0009163-G/RN ·
+  <a href="https://instagram.com/personal_heide.a" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>@personal_heide.a</a>
+</footer>
+
+<a class="wpp-float" href="https://wa.me/5584996670310" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.11.82.83-3.03-.2-.31a8.2 8.2 0 1 1 6.96 3.84Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.24-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.85-.86 2.07s.88 2.4 1 2.57c.12.16 1.73 2.64 4.2 3.7.59.26 1.05.41 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"/></svg></a>
+
+<script>
+const b=document.getElementById('burger'),n=document.getElementById('nav');
+function fecha(){n.classList.remove('open');b.setAttribute('aria-expanded','false')}
+b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+n.querySelectorAll('a').forEach(a=>a.addEventListener('click',fecha));
+</script>
+<style>
+/* assistente */
+.wpp-float{bottom:96px;right:22px;width:46px;height:46px}.wpp-float .ico{width:24px;height:24px}
+#ha-launch{position:fixed;right:18px;bottom:18px;z-index:70;width:64px;height:64px;border-radius:50%;border:3px solid var(--rosa);padding:0;background:var(--preto);cursor:pointer;box-shadow:0 10px 28px rgba(230,25,95,.55)}
+#ha-launch img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 30%}
+#ha-launch .dot,#ha-chat .dot{position:absolute;right:0;bottom:2px;width:15px;height:15px;border-radius:50%;background:#3ddc84;border:2px solid var(--preto)}
+#ha-tip{position:fixed;right:92px;bottom:30px;z-index:70;background:#fff;color:#111;font-size:.85rem;font-weight:600;padding:10px 14px;border-radius:14px 14px 4px 14px;box-shadow:0 8px 24px rgba(0,0,0,.4);max-width:210px;display:none;cursor:pointer}
+#ha-chat{position:fixed;right:18px;bottom:96px;z-index:80;width:min(380px,calc(100vw - 24px));height:min(560px,calc(100vh - 120px));background:#1a1a1d;color:#fff;border:1px solid var(--rosa);border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.6);display:none;flex-direction:column;overflow:hidden}
+#ha-chat.open{display:flex}
+.ha-h{background:linear-gradient(135deg,var(--rosa),var(--vinho));padding:14px 16px;display:flex;gap:12px;align-items:center}
+.ha-av{position:relative;width:46px;height:46px;flex:none}
+.ha-av img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 30%;border:2px solid #fff}
+.ha-h b{display:block;font-size:.98rem}.ha-h small{font-size:.74rem;opacity:.92}
+.ha-x{margin-left:auto;background:none;border:0;color:#fff;cursor:pointer;width:34px;height:34px}.ha-x svg{width:22px;height:22px}
+.ha-b{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--preto)}
+.ha-m{max-width:86%;padding:10px 14px;border-radius:16px;font-size:.9rem;line-height:1.5;white-space:pre-line}
+.ha-m.bot{background:#232327;border:1px solid #34343a;border-bottom-left-radius:4px;align-self:flex-start}
+.ha-m.me{background:var(--rosa);border-bottom-right-radius:4px;align-self:flex-end}
+.ha-m.typing{display:flex;gap:4px;padding:14px}
+.ha-m.typing i{width:7px;height:7px;border-radius:50%;background:#999;animation:hab 1s infinite}
+.ha-m.typing i:nth-child(2){animation-delay:.15s}.ha-m.typing i:nth-child(3){animation-delay:.3s}
+@keyframes hab{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-5px);opacity:1}}
+.ha-q{display:flex;flex-wrap:wrap;gap:8px;align-self:flex-start}
+.ha-q button,.ha-wa{font:inherit;font-size:.8rem;font-weight:600;color:#ff8fb5;background:transparent;border:1.5px solid var(--rosa);border-radius:999px;padding:8px 13px;cursor:pointer;text-decoration:none}
+.ha-q button:hover{background:var(--rosa);color:#fff}
+.ha-wa{background:var(--rosa);color:#fff;align-self:flex-start;display:inline-block}
+.ha-f{display:flex;gap:8px;padding:12px;border-top:1px solid #34343a;background:#1a1a1d}
+.ha-f input{flex:1;min-width:0;background:#232327;border:1px solid #34343a;border-radius:999px;padding:11px 16px;color:#fff;font:inherit;font-size:.9rem;outline:none}
+.ha-f input:focus{border-color:var(--rosa)}
+.ha-f button{flex:none;width:42px;height:42px;border-radius:50%;border:0;background:var(--rosa);color:#fff;cursor:pointer;display:grid;place-items:center}
+.ha-f button svg{width:20px;height:20px}
+.ha-prog{height:4px;background:#34343a}#ha-bar{height:100%;width:0;background:var(--rosa);transition:width .4s}
+.ha-card{align-self:stretch;background:#232327;border:1px solid var(--rosa);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.ha-card h4{font-size:1.05rem;color:#ff8fb5}
+.ha-r b{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--rosa);margin-bottom:2px}
+.ha-r span{font-size:.86rem;color:#ececf1;line-height:1.45}
+.ha-note{font-size:.74rem;color:#999;border-top:1px solid #34343a;padding-top:8px}
+#ha-launch.hide{display:none}
+@media(max-width:600px){#ha-chat{right:8px;left:8px;width:auto;bottom:8px;height:calc(100vh - 16px);height:calc(100dvh - 16px)}}
+</style>
+
+<div id="ha-tip">Oi! Quer fazer um diagnóstico rápido do seu treino?</div>
+<button id="ha-launch" aria-label="Abrir chat com a assistente da Heide"><img src="img/heide-2.png" alt="Heide Araujo"><span class="dot"></span></button>
+<div id="ha-chat" role="dialog" aria-label="Assistente da Heide Araujo">
+  <div class="ha-h">
+    <div class="ha-av"><img src="img/heide-2.png" alt="Heide Araujo"><span class="dot"></span></div>
+    <div><b>Assistente da Heide</b><small>Online agora · diagnóstico em 1 minuto</small></div>
+    <button class="ha-x" aria-label="Fechar chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="ha-prog"><div id="ha-bar"></div></div>
+  <div class="ha-b" id="ha-body"></div>
+  <form class="ha-f" id="ha-form" autocomplete="off" style="display:none">
+    <input id="ha-in" type="text" placeholder="Digite aqui..." aria-label="Digite sua resposta">
+    <button type="submit" aria-label="Enviar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
+  </form>
+</div>
+<script>
+(function(){
+var WA="https://wa.me/5584996670310";
+var chat=document.getElementById('ha-chat'),launch=document.getElementById('ha-launch'),tip=document.getElementById('ha-tip'),body=document.getElementById('ha-body'),form=document.getElementById('ha-form'),input=document.getElementById('ha-in'),bar=document.getElementById('ha-bar');
+var STEPS=[
+{id:"nome",q:"Pra começar, qual é o seu nome?",text:true},
+{id:"idade",q:"Prazer, {nome}! Qual a sua faixa de idade?",o:["Menos de 30","30 a 39","40 a 49","50 ou mais"]},
+{id:"objetivo",q:"Qual é o seu principal objetivo hoje?",o:["Emagrecer","Ganhar massa muscular","Os dois: emagrecer e definir","Mais saúde e disposição","Me condicionar com aulas"]},
+{id:"exp",q:"Como está a sua relação com o treino?",o:["Nunca treinei","Parei há muito tempo","Treino, mas sem resultado","Treino regularmente"]},
+{id:"dificuldade",q:"O que mais atrapalha você hoje?",o:["Começo e paro","Falta de tempo","Não sei se faço certo","Meu corpo não muda"]},
+{id:"saude",q:"Você tem alguma dor, lesão ou condição que precisa de cuidado?",o:["Não tenho","Dor ou lesão","Condição de saúde","Gestação ou pós-parto"]},
+{id:"freq",q:"Quantas vezes por semana você consegue treinar?",o:["2 vezes","3 vezes","4 vezes ou mais","Não sei ainda"]},
+{id:"formato",q:"Qual formato faz mais sentido pra você?",o:["Online pelo aplicativo","Presencial","Ainda não sei"]}
+];
+var A={},cur=0,busy=false,started=false;
+function el(t,c,x){var d=document.createElement(t);if(c)d.className=c;if(x!=null)d.textContent=x;return d}
+function scroll(){body.scrollTop=body.scrollHeight}
+function add(text,who){var d=el('div','ha-m '+who,text);body.appendChild(d);scroll();return d}
+function typing(cb,ms){busy=true;var t=el('div','ha-m bot typing');t.innerHTML='<i></i><i></i><i></i>';body.appendChild(t);scroll();setTimeout(function(){t.remove();busy=false;cb()},ms||700)}
+function clearChips(){body.querySelectorAll('.ha-q').forEach(function(x){x.remove()})}
+function progress(){bar.style.width=Math.min(100,Math.round(cur/STEPS.length*100))+'%'}
+function ask(){
+ progress();
+ if(cur>=STEPS.length){return finish()}
+ var st=STEPS[cur];
+ typing(function(){
+  add(st.q.replace('{nome}',A.nome||''),'bot');
+  if(st.text){form.style.display='flex';input.placeholder='Digite seu nome...';input.focus()}
+  else{form.style.display='none';var w=el('div','ha-q');st.o.forEach(function(o){var b=el('button',null,o);b.type='button';b.onclick=function(){answer(o)};w.appendChild(b)});body.appendChild(w);scroll()}
+ },cur===0?500:650)
+}
+function answer(v){
+ if(busy)return;v=String(v).trim();if(!v)return;
+ var st=STEPS[cur];if(st.id==='nome'){v=v.replace(/[<>]/g,'').slice(0,40);v=v.charAt(0).toUpperCase()+v.slice(1)}
+ clearChips();A[st.id]=v;add(v,'me');form.style.display='none';cur++;ask()
+}
+function plan(){
+ var o=A.objetivo,exp=A.exp,dif=A.dificuldade,sa=A.saude,id=A.idade,fr=A.freq,fm=A.formato;
+ var foco={"Emagrecer":"Emagrecimento: treino de força combinado com gasto energético, olhando para a composição corporal e não só para a balança.","Ganhar massa muscular":"Hipertrofia: progressão de carga planejada, boa técnica de execução e volume ajustado ao seu nível.","Os dois: emagrecer e definir":"Recomposição corporal: perder gordura e ganhar firmeza ao mesmo tempo, com treino de força como base.","Mais saúde e disposição":"Saúde e disposição: treino de força e mobilidade, num ritmo que você consiga manter, com evolução constante.","Me condicionar com aulas":"Condicionamento: aulas como Intense HIIT e Ritbox, combinadas com um treino de apoio."}[o];
+ var freq;if(exp==="Nunca treinei"||exp==="Parei há muito tempo")freq="Começar com 3 vezes por semana, com progressão gradual, sem pular etapas.";else if(exp==="Treino, mas sem resultado")freq="3 a 4 vezes por semana, mas com o planejamento revisto: o problema costuma estar na estratégia, não no esforço.";else freq="3 a 4 vezes por semana, com ajustes semanais pra manter a evolução.";
+ if(fr==="2 vezes")freq+=" Você indicou 2 vezes: dá pra começar assim e aumentar conforme a rotina permitir.";
+ var apoio={"Começo e paro":"Acompanhamento semanal e metas curtas, pra você enxergar progresso cedo e manter a constância.","Falta de tempo":"Treinos objetivos no aplicativo, montados pra caber na sua rotina.","Não sei se faço certo":"Treino organizado no aplicativo, com orientação da Heide e ajustes sempre que você tiver dúvida.","Meu corpo não muda":"Revisão do estímulo e da progressão de carga, com ajustes toda semana conforme a sua evolução."}[dif];
+ var aten=[];
+ if(sa==="Dor ou lesão")aten.push("Dor ou lesão: a Heide adapta o treino com segurança e, em alguns casos, pode indicar liberação médica.");
+ if(sa==="Condição de saúde")aten.push("Condição de saúde: a Heide vai querer entender seu histórico antes de montar o treino.");
+ if(sa==="Gestação ou pós-parto")aten.push("Gestação ou pós-parto: o treino precisa ser adaptado a essa fase, e a Heide conversa com você sobre isso.");
+ if(id==="40 a 49"||id==="50 ou mais")aten.push("Nessa fase da vida, o treino de força ganha prioridade pra manter e construir massa muscular.");
+ if(!aten.length)aten.push("Nenhum ponto de atenção informado. A conversa inicial confirma seu ponto de partida.");
+ var form_;
+ if(fm==="Online pelo aplicativo")form_="Consultoria online: treino individual no aplicativo, com acompanhamento e ajustes toda semana.";
+ else if(fm==="Presencial")form_="Personal presencial: a Heide combina com você os dias e o local.";
+ else form_="Online pelo aplicativo ou presencial. Vocês definem juntas na conversa.";
+ if(o==="Me condicionar com aulas")form_="Aulas de Intense HIIT e Ritbox, com possibilidade de combinar com personal ou consultoria.";
+ return {foco:foco,freq:freq,apoio:apoio,aten:aten,formato:form_}
+}
+function summary(P){
+ return "Oi Heide! Fiz o diagnóstico inicial no seu site.\n\nNome: "+A.nome+"\nIdade: "+A.idade+"\nObjetivo: "+A.objetivo+"\nRelação com treino: "+A.exp+"\nMaior dificuldade: "+A.dificuldade+"\nSaúde/limitações: "+A.saude+"\nDisponibilidade: "+A.freq+"\nFormato preferido: "+A.formato+"\n\nFoco sugerido: "+P.foco.split(':')[0]+"\nQuero começar meu acompanhamento!"
+}
+function card(P){
+ var c=el('div','ha-card');
+ c.appendChild(el('h4',null,'Seu diagnóstico inicial, '+A.nome));
+ function row(t,x){var r=el('div','ha-r');r.appendChild(el('b',null,t));r.appendChild(el('span',null,x));c.appendChild(r)}
+ row('Foco recomendado',P.foco);row('Frequência',P.freq);row('Como vamos te apoiar',P.apoio);row('Formato',P.formato);row('Pontos de atenção',P.aten.join(' '));
+ c.appendChild(el('p','ha-note','Orientação inicial com base nas suas respostas. Não substitui a avaliação da Heide, que confirma tudo no primeiro contato.'));
+ body.appendChild(c);scroll()
+}
+function finish(){
+ progress();
+ typing(function(){
+  add("Pronto, "+A.nome+"! Analisei suas respostas e montei o seu diagnóstico inicial:",'bot');
+  var P=plan();card(P);
+  var msg=summary(P);
+  setTimeout(function(){
+   add("Quer que a Heide monte seu plano? Copie o resumo e cole na conversa do WhatsApp, assim ela já começa sabendo tudo sobre você.",'bot');
+   var w=el('div','ha-q');
+   var cp=el('button',null,'Copiar meu resumo');cp.type='button';
+   cp.onclick=function(){var ok=function(){cp.textContent='Resumo copiado!'};try{navigator.clipboard.writeText(msg).then(ok,function(){showMsg(msg)})}catch(e){showMsg(msg)}};
+   w.appendChild(cp);
+   var rs=el('button',null,'Refazer diagnóstico');rs.type='button';rs.onclick=restart;w.appendChild(rs);
+   body.appendChild(w);
+   var a=el('a','ha-wa','Enviar para a Heide no WhatsApp');a.href=WA;a.target='_blank';a.rel='noopener';body.appendChild(a);scroll()
+  },500)
+ },1400)
+}
+function showMsg(m){var pre=el('div','ha-m bot',m);pre.style.userSelect='text';body.appendChild(pre);scroll()}
+function restart(){body.innerHTML='';A={};cur=0;progress();ask()}
+function open(){chat.classList.add('open');launch.classList.add('hide');tip.style.display='none';
+ if(!started){started=true;busy=true;setTimeout(function(){busy=false;add("Oi! Eu sou a assistente da Heide Araujo, personal trainer.",'bot');typing(function(){add("Vou te fazer algumas perguntas rápidas (leva cerca de 1 minuto) pra montar um diagnóstico inicial do seu treino.",'bot');cur=0;ask()},900)},350)}
+ else if(form.style.display==='flex')setTimeout(function(){input.focus()},50)}
+function close(){chat.classList.remove('open');launch.classList.remove('hide')}
+launch.onclick=open;tip.onclick=open;chat.querySelector('.ha-x').onclick=close;
+form.onsubmit=function(e){e.preventDefault();var v=input.value;input.value='';answer(v)};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+setTimeout(function(){if(!chat.classList.contains('open'))tip.style.display='block'},3500);
+})();
+</script>
+
+</body>
+</html>
